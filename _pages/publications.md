@@ -24,12 +24,8 @@ author_profile: true
 <img src="../images/REP_1227.jpg" alt="WP" width="15" height="20" /> Henri Gruhl, Robin Kottmann. "Can Hospitals Protect Patients from Extreme Heat? Evidence from Hospital-Acquired Dehydration." <em>Ruhr
     Economic Papers</em> 1227 (2026) . <strong>Submitted.</strong> 
     <br />
-    <a href="https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Ruhr_Economic_Papers/REP_26_1227.pdf">Link</a> 
+    <a href="https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Ruhr_Economic_Papers/REP_26_1227.pdf">Link</a>
 
-<details>
-    <summary>Abstract</summary>
-    Is the healthcare system equipped to protect patients from extreme heat? Linking daily temperatures to administrative records covering 41.3 million German hospital admissions, we examine hospital-acquired dehydration among patients without dehydration at admission. Relative to stays at 15–20°C, exposure above 30°C increases dehydration by 0.63 percentage points (17%) and acute kidney failure, an objective dehydration-related outcome, by 0.08 percentage points (4.7%). Effects are concentrated among older patients and those with dementia. Our findings show that extreme heat not only increases demand for care, but also compromises patient protection within hospitals, highlighting the need for adaptation to prevent avoidable in-hospital deterioration.
-</details>
 
 ### Environmental Regulation and Mental Health: Evidence from Driving Restrictions
 <img src="../images/REP_1093.jpg" alt="WP" width="15" height="20" /> Johannes Brehm, Henri Gruhl, Robin Kottmann, Laura
@@ -49,11 +45,7 @@ Schmitz. "Low Depression Zones? The Effect of Driving Restrictions on Air Pollut
 ### Ambient Temperature and the Risk of Hospital-Acquired Infections.
 Robin Kottmann. <strong>Draft on request. </strong> 
     <br />
-    
-<details>
-    <summary>Abstract</summary>
-    This study estimates how short-run exposure to extreme temperatures affects hospital-acquired infections (HAIs). Using German administrative health data (2005-2023) linked to local weather, I exploit quasi-random daily temperature variation during the first three days of admission. I find that extreme heat significantly increases HAI risk: each day ≥30°C raises infection probability by 0.06 percentage points (1.43 percent), while extreme cold reduces it. These effects are concentrated among vulnerable patients, high-risk procedures, smaller hospitals, and historically cooler regions. These findings highlight a critical clinical channel through which climate change impacts healthcare systems.
-</details>
+
 
 ### Retirement Duration Effects on Health
 Henrik Bergschneider, Robin Kottmann, Hendrik Schmitz, Matthias Westphal
